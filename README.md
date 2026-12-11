@@ -55,6 +55,7 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 | [0948-sort-an-array](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0948-sort-an-array) |
 | [0968-beautiful-array](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0968-beautiful-array) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/amitsah02/my-leetcode-solutions/tree/master/1486-find-the-distance-value-between-two-arrays) |
+| [1572-matrix-diagonal-sum](https://github.com/amitsah02/my-leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
 | [2094-finding-3-digit-even-numbers](https://github.com/amitsah02/my-leetcode-solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/amitsah02/my-leetcode-solutions/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2401-longest-nice-subarray](https://github.com/amitsah02/my-leetcode-solutions/tree/master/2401-longest-nice-subarray) |
@@ -447,6 +448,7 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 |  |
 | ------- |
 | [0221-maximal-square](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0221-maximal-square) |
+| [1572-matrix-diagonal-sum](https://github.com/amitsah02/my-leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
 ## Enumeration
 |  |
 | ------- |
