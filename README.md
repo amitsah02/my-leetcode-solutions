@@ -52,6 +52,7 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 | [0674-longest-continuous-increasing-subsequence](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0792-binary-search](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0792-binary-search) |
 | [0890-lemonade-change](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0890-lemonade-change) |
+| [0918-maximum-sum-circular-subarray](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0948-sort-an-array](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0948-sort-an-array) |
 | [0968-beautiful-array](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0968-beautiful-array) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/amitsah02/my-leetcode-solutions/tree/master/1486-find-the-distance-value-between-two-arrays) |
@@ -152,6 +153,7 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 | [0169-majority-element](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0191-number-of-1-bits) |
+| [0918-maximum-sum-circular-subarray](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0948-sort-an-array](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0948-sort-an-array) |
 | [0968-beautiful-array](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0968-beautiful-array) |
 ## String
@@ -247,6 +249,7 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 | [0472-concatenated-words](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0472-concatenated-words) |
 | [0516-longest-palindromic-subsequence](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0647-palindromic-substrings](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0647-palindromic-substrings) |
+| [0918-maximum-sum-circular-subarray](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1013-fibonacci-number](https://github.com/amitsah02/my-leetcode-solutions/tree/master/1013-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/amitsah02/my-leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 ## Recursion
@@ -504,8 +507,13 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0918-maximum-sum-circular-subarray](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Geometry
 |  |
 | ------- |
 | [0223-rectangle-area](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0223-rectangle-area) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
