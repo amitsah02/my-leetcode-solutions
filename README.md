@@ -63,6 +63,7 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 | [2094-finding-3-digit-even-numbers](https://github.com/amitsah02/my-leetcode-solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/amitsah02/my-leetcode-solutions/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2401-longest-nice-subarray](https://github.com/amitsah02/my-leetcode-solutions/tree/master/2401-longest-nice-subarray) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/amitsah02/my-leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/amitsah02/my-leetcode-solutions/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Hash Table
 |  |
@@ -131,6 +132,7 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 | [0908-middle-of-the-linked-list](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0908-middle-of-the-linked-list) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/amitsah02/my-leetcode-solutions/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/amitsah02/my-leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/amitsah02/my-leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/amitsah02/my-leetcode-solutions/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Binary Search
 |  |
@@ -148,6 +150,7 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 | [0792-binary-search](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0792-binary-search) |
 | [1044-longest-duplicate-substring](https://github.com/amitsah02/my-leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/amitsah02/my-leetcode-solutions/tree/master/1486-find-the-distance-value-between-two-arrays) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/amitsah02/my-leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/amitsah02/my-leetcode-solutions/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Divide and Conquer
 |  |
@@ -301,6 +304,7 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 | [0948-sort-an-array](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0948-sort-an-array) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/amitsah02/my-leetcode-solutions/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [2094-finding-3-digit-even-numbers](https://github.com/amitsah02/my-leetcode-solutions/tree/master/2094-finding-3-digit-even-numbers) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/amitsah02/my-leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Backtracking
 |  |
 | ------- |
