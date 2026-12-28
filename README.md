@@ -388,6 +388,7 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 ## Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0222-count-complete-tree-nodes) |
@@ -396,6 +397,7 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 ## Depth-First Search
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0226-invert-binary-tree) |
@@ -406,6 +408,7 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 ## Binary Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0222-count-complete-tree-nodes) |
@@ -446,6 +449,7 @@ Personal Java solutions to LeetCode problems. Organized by topic for efficient r
 ## Breadth-First Search
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0226-invert-binary-tree](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0399-evaluate-division](https://github.com/amitsah02/my-leetcode-solutions/tree/master/0399-evaluate-division) |
